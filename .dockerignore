@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+*.db
+*.log
+menu_qr.png
+menu1_qr.png
+menu2_qr.png
+static/qr/*
+.env

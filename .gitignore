@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pytest_cache/
+
+# Virtual env
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and logs
+*.db
+*.log
+
+# Generated images
+menu_qr.png
+menu1_qr.png
+menu2_qr.png
+static/qr/*
+
+# Env files
+.env
+
+# Docker
+.dockerignore

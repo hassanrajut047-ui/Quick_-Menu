@@ -1,0 +1,74 @@
+{
+  "sukkur-bbq": {
+    "name": "Sukkur BBQ",
+    "name_ur": "سکھر بی بی کیو",
+    "whatsapp": "923001234567",
+    "menu": [
+      {
+        "name": "Chicken Karahi",
+        "name_ur": "چکن کڑاہی",
+        "price": 1200,
+        "image_url": "/static/imgs/Chicken-Karahi.jpg",
+        "is_available": true,
+        "is_chefs_special": true,
+        "category": "Main Course"
+      },
+      {
+        "name": "Chicken Biryani",
+        "name_ur": "چکن بریانی",
+        "price": 300,
+        "image_url": "/static/imgs/Chicken-Biryani-Recipe.jpg",
+        "is_available": true,
+        "is_chefs_special": false,
+        "category": "Main Course"
+      },
+      {
+        "name": "Seekh Kabab",
+        "name_ur": "سیکھ کباب",
+        "price": 300,
+        "image_url": "/static/imgs/Seekh-Kebab-4.jpg",
+        "is_available": true,
+        "is_chefs_special": false,
+        "category": "Starter"
+      }
+    ],
+    "theme": "default",
+    "tables": [],
+    "admin_password": "R1z2H3b1F1"
+  },
+  "royal-cafe": {
+    "name": "Royal Cafe",
+    "name_ur": "رائل کیفے",
+    "whatsapp": "923111222333",
+    "menu": [
+      {
+        "name": "Zinger Burger",
+        "name_ur": "زنگر برگر",
+        "price": 450.0,
+        "image_url": "/static/imgs/zinger-burger.jpg",
+        "is_available": true,
+        "is_chefs_special": false,
+        "category": "Main Course"
+      },
+      {
+        "name": "Club Sandwich",
+        "name_ur": "کلب سینڈوچ",
+        "price": 550.0,
+        "image_url": "/static/imgs/club-sandwich.jpg",
+        "is_available": true,
+        "is_chefs_special": true,
+        "category": "Starter"
+      },
+      {
+        "name": "Cold Coffee",
+        "name_ur": "کولڈ کافی",
+        "price": 300.0,
+        "image_url": "/static/imgs/cold-coffe.jpg",
+        "is_available": true,
+        "is_chefs_special": false,
+        "category": "Cold Drinks"
+      }
+    ],
+    "theme": "default"
+  }
+}
